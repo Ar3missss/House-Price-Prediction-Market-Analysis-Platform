@@ -89,7 +89,5 @@ Dashboards cover:
 - Seasonal sale volume and average price trends
 - Predicted vs actual price scatter for model output review
 
-Tableau Public link — [Add link]
-
 ---
 
